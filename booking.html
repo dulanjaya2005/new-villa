@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Now — Hotel Shiromi And Rest</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-logo">Hotel Shiromi And <span>Rest</span></div>
+  <div class="loader-bar"></div>
+</div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Hotel Shiromi And <span>Rest</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="service.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="booking.html" class="nav-cta active">Book Now</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section class="page-hero">
+  <img src="https://images.unsplash.com/photo-1588956158072-b61e1eeacfa5?w=1800&q=85" alt="Book Now" />
+  <div class="page-hero-content">
+    <h1>Book Your <em>Journey</em></h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Book Now</div>
+  </div>
+</section>
+
+<section class="booking-section">
+  <div class="booking-wrapper">
+    <!-- Info Panel -->
+    <div class="reveal-left">
+      <h2>Start Your<br><em style="font-family:var(--font-display);font-style:italic;color:var(--sand)">Sri Lanka Adventure</em></h2>
+      <p>Fill out the form and our dedicated travel team will get back to you within 24 hours to confirm your booking and arrange any special requirements.</p>
+
+      <div class="booking-contact-item">
+        <i class="fas fa-phone"></i>
+        <div><h4>Call Us</h4><p>+94 77 123 4567</p></div>
+      </div>
+      <div class="booking-contact-item">
+        <i class="fas fa-envelope"></i>
+        <div><h4>Email Us</h4><p>bookings@ceylonluxe.lk</p></div>
+      </div>
+      <div class="booking-contact-item">
+        <i class="fab fa-whatsapp"></i>
+        <div><h4>WhatsApp</h4><p>+94 77 123 4567</p></div>
+      </div>
+      <div class="booking-contact-item">
+        <i class="fas fa-clock"></i>
+        <div><h4>Response Time</h4><p>Within 24 hours</p></div>
+      </div>
+
+      <div style="margin-top:2.5rem;padding:1.5rem;background:linear-gradient(135deg,var(--deep-green),var(--mid-green));border-radius:var(--radius-lg);color:var(--white)">
+        <div style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--sand);margin-bottom:.5rem">Flexible Bookings</div>
+        <p style="font-size:.85rem;line-height:1.7;opacity:.85">We offer free cancellation up to 14 days before your arrival date. No booking fees, no hidden charges.</p>
+      </div>
+    </div>
+
+    <!-- Booking Form -->
+    <div class="reveal-right">
+      <div class="booking-form">
+        <h3>Reserve Your Experience</h3>
+        <p>All fields marked with * are required</p>
+        <form id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bName">Full Name *</label>
+              <input type="text" id="bName" placeholder="John Smith" />
+              <span class="form-error" id="bNameErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="bEmail">Email Address *</label>
+              <input type="email" id="bEmail" placeholder="john@example.com" />
+              <span class="form-error" id="bEmailErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="bPhone">Phone Number *</label>
+              <input type="tel" id="bPhone" placeholder="+1 234 567 8900" />
+              <span class="form-error" id="bPhoneErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="bGuests">Number of Guests</label>
+              <select id="bGuests">
+                <option value="">Select guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bService">Service Type *</label>
+              <select id="bService">
+                <option value="">Select a service</option>
+                <option value="villa">Luxury Villa</option>
+                <option value="safari">Safari Tour</option>
+                <option value="boat">Boat Tour</option>
+                <option value="package">Complete Package</option>
+                <option value="custom">Custom Itinerary</option>
+              </select>
+              <span class="form-error" id="bServiceErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="bDate">Travel Date *</label>
+              <input type="date" id="bDate" />
+              <span class="form-error" id="bDateErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="bDuration">Duration</label>
+              <select id="bDuration">
+                <option value="">Select duration</option>
+                <option>1 Day</option>
+                <option>2–3 Days</option>
+                <option>4–6 Days</option>
+                <option>7–10 Days</option>
+                <option>10+ Days</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bBudget">Budget Range (USD)</label>
+              <select id="bBudget">
+                <option value="">Select budget</option>
+                <option>$500 – $1,000</option>
+                <option>$1,000 – $3,000</option>
+                <option>$3,000 – $5,000</option>
+                <option>$5,000 – $10,000</option>
+                <option>$10,000+</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="bMessage">Special Requests / Message</label>
+              <textarea id="bMessage" rows="5" placeholder="Tell us about your ideal experience, dietary requirements, special occasions, or any other requests..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">
+            <i class="fas fa-paper-plane" style="margin-right:.5rem"></i> Send Booking Request
+          </button>
+          <div id="successMsg" class="success-msg">
+            <i class="fas fa-check-circle" style="margin-right:.5rem;color:var(--mid-green)"></i>
+            Thank you! Your booking request has been received. We'll be in touch within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Book -->
+<section class="section" style="background:var(--sand-pale)">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-label">Peace of Mind</span>
+      <h2 class="section-title">Why Book <em>With Us</em></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem" class="booking-why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon"><i class="fas fa-lock"></i></div>
+        <h3>Secure Booking</h3>
+        <p>All payments are processed through encrypted, secure payment gateways.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon"><i class="fas fa-undo"></i></div>
+        <h3>Free Cancellation</h3>
+        <p>Cancel up to 14 days before arrival for a full refund, no questions asked.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon"><i class="fas fa-headset"></i></div>
+        <h3>24/7 Support</h3>
+        <p>Your travel manager is available day and night throughout your trip.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon"><i class="fas fa-award"></i></div>
+        <h3>Best Price</h3>
+        <p>We guarantee the best available rate. Find lower and we'll match it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 768px) {
+    .booking-why-grid { grid-template-columns: 1fr 1fr !important; }
+  }
+  @media (max-width: 480px) {
+    .booking-why-grid { grid-template-columns: 1fr !important; }
+  }
+</style>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">Hotel Shiromi And  <span>Rest</span></a>
+      <p>Sri Lanka's premier luxury travel brand. Crafting extraordinary journeys since 2014.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#villas">Luxury Villas</a></li>
+        <li><a href="services.html#safari">Safari Tours</a></li>
+        <li><a href="services.html#boat">Boat Tours</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+94771234567"><i class="fas fa-phone" style="margin-right:.5rem;color:var(--sand)"></i> +94 77 123 4567</a></li>
+        <li><a href="mailto:hello@hotelshiromiandrest.com"><i class="fas fa-envelope" style="margin-right:.5rem;color:var(--sand)"></i> hello@hotelshiromiandrest.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Hotel Shiromi And Rest. All rights reserved.</p>
+    <p>Privacy Policy &nbsp;|&nbsp; Terms of Service</p>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox">
+  <button id="lightboxClose" class="lightbox-close"><i class="fas fa-times"></i></button>
+  <button id="lightboxPrev" class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <div class="lightbox-inner"><img id="lightboxImg" src="" alt="" /></div>
+  <button id="lightboxNext" class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<a href="https://wa.me/94771234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button id="scrollTop" class="scroll-top"><i class="fas fa-chevron-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>

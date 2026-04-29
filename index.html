@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ceylon Luxe — Hotel Shiromi And Rest</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">Hotel Shiromi And <span>Rest</span></div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Hotel Shiromi And <span>Rest</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger" role="button" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-slides">
+    <div class="hero-slide active"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fas fa-gem"></i> Sri Lanka's Premier Travel Brand</div>
+    <h1 class="hero-title">Explore Sri Lanka<br><em>in Style</em></h1>
+    <p class="hero-sub">Luxury Villas &nbsp;·&nbsp; Wildlife Safaris &nbsp;·&nbsp; Boat Tours</p>
+    <div class="hero-buttons">
+      <a href="booking.html" class="btn-primary">Book Now</a>
+      <a href="services.html" class="btn-outline">Explore Services</a>
+    </div>
+  </div>
+  <div class="hero-indicators">
+    <button class="active"></button>
+    <button></button>
+    <button></button>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- Stats Banner -->
+<div class="stats-banner">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <div class="stat-number" data-count="1200" data-suffix="+">0+</div>
+      <div class="stat-label">Happy Travellers</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-count="15" data-suffix="+">0+</div>
+      <div class="stat-label">Luxury Villas</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-count="8" data-suffix="+">0+</div>
+      <div class="stat-label">Safari Destinations</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-count="10" data-suffix="">0</div>
+      <div class="stat-label">Years of Excellence</div>
+    </div>
+  </div>
+</div>
+
+<!-- About Preview -->
+<section class="about-preview" id="about">
+  <div class="about-grid">
+    <div class="about-images reveal-left">
+      <img class="about-img-main"
+        src="https://images.unsplash.com/photo-1586611292717-f828b167408c?w=800&q=80"
+        alt="Luxury Villa Pool" />
+      <img class="about-img-accent"
+        src="https://images.unsplash.com/photo-1562602833-0f4ab2fc46e3?w=500&q=80"
+        alt="Sri Lanka Wildlife" />
+      <div class="about-stat-pill">
+        <strong>★ 4.9</strong>
+        <span>Guest Rating</span>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <span class="section-label">About Ceylon Luxe</span>
+      <h2 class="section-title">Your Island,<br><em>Reimagined</em></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Founded with a passion for Sri Lanka's breathtaking beauty, Ceylon Luxe crafts immersive luxury experiences that connect you to the island's soul — from misty highlands to turquoise shores.</p>
+      <div class="about-features">
+        <div class="about-feature">
+          <i class="fas fa-concierge-bell"></i>
+          <div><h4>24/7 Concierge</h4><p>Personalized support throughout your journey</p></div>
+        </div>
+        <div class="about-feature">
+          <i class="fas fa-shield-alt"></i>
+          <div><h4>Fully Insured</h4><p>Every tour is comprehensively covered</p></div>
+        </div>
+        <div class="about-feature">
+          <i class="fas fa-leaf"></i>
+          <div><h4>Eco Conscious</h4><p>Sustainable travel without compromise</p></div>
+        </div>
+        <div class="about-feature">
+          <i class="fas fa-star"></i>
+          <div><h4>Award Winning</h4><p>Best Luxury Tour Operator 2023 & 2024</p></div>
+        </div>
+      </div>
+      <br>
+      <a href="about.html" class="btn-primary" style="display:inline-block">Discover Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services-preview" id="services">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Curated <em>Experiences</em></h2>
+      <p class="section-sub" style="margin:0 auto">Three signature experiences, each crafted to reveal a different facet of this extraordinary island.</p>
+    </div>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80" alt="Luxury Villas" />
+      <div class="service-card-overlay">
+        <div class="service-card-icon"><i class="fas fa-home"></i></div>
+        <h3>Luxury Villas</h3>
+        <p>Private pool estates with panoramic views, world-class amenities, and personalised butler service.</p>
+        <a href="services.html#villas" class="service-card-link">Explore <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=800&q=80" alt="Safari Tours" />
+      <div class="service-card-overlay">
+        <div class="service-card-icon"><i class="fas fa-binoculars"></i></div>
+        <h3>Safari Tours</h3>
+        <p>Expert-guided jeep safaris through Yala and Udawalawe — home to leopards, elephants, and more.</p>
+        <a href="services.html#safari" class="service-card-link">Explore <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Boat Tours" />
+      <div class="service-card-overlay">
+        <div class="service-card-icon"><i class="fas fa-ship"></i></div>
+        <h3>Boat Tours</h3>
+        <p>Glide through serene lagoons, ocean swells, and gilded sunsets on our private chartered boats.</p>
+        <a href="services.html#boat" class="service-card-link">Explore <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Destinations -->
+<section class="destinations" id="destinations">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Popular Destinations</span>
+      <h2 class="section-title">Discover <em>Sri Lanka</em></h2>
+      <p class="section-sub">From ancient temples to wild coasts, every corner tells a story.</p>
+    </div>
+  </div>
+  <div class="dest-grid" style="max-width:1200px;margin:3rem auto 0">
+    <div class="dest-card reveal">
+      <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=1000&q=80" alt="Sigiriya" />
+      <div class="dest-card-info"><h3>Sigiriya</h3><span>Ancient Rock Fortress</span></div>
+    </div>
+    <div class="dest-card reveal">
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80" alt="Yala" />
+      <div class="dest-card-info"><h3>Yala</h3><span>National Park & Safari</span></div>
+    </div>
+    <div class="dest-card reveal">
+      <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80" alt="Mirissa" />
+      <div class="dest-card-info"><h3>Mirissa</h3><span>Whale Watching & Beaches</span></div>
+    </div>
+    <div class="dest-card reveal">
+      <img src="https://images.unsplash.com/photo-1580502304784-8985b7eb7260?w=600&q=80" alt="Kandy" />
+      <div class="dest-card-info"><h3>Kandy</h3><span>Cultural Heritage City</span></div>
+    </div>
+    <div class="dest-card reveal">
+      <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=600&q=80" alt="Galle" />
+      <div class="dest-card-info"><h3>Galle Fort</h3><span>Historic Coastal Town</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-label">Guest Stories</span>
+      <h2 class="section-title">What Our <em>Guests Say</em></h2>
+    </div>
+  </div>
+  <div class="testimonials-grid" style="max-width:1200px;margin:3rem auto 0">
+    <div class="testimonial-card reveal">
+      <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+      <p>"Absolutely phenomenal experience. The villa was breathtaking, and our safari guide was incredibly knowledgeable. Ceylon Luxe exceeded every expectation."</p>
+      <div class="testimonial-author">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="James" />
+        <div><h4>James Whitfield</h4><span>London, UK</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+      <p>"The sunset boat tour was magical — pure golden light over the Indian Ocean. The team handled everything flawlessly. We'll definitely be back."</p>
+      <div class="testimonial-author">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Sophie" />
+        <div><h4>Sophie Laurent</h4><span>Paris, France</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+      <p>"Sri Lanka has always been on my bucket list, and Ceylon Luxe made it absolutely perfect. From Yala's wildlife to Mirissa's beaches — an unforgettable 10 days."</p>
+      <div class="testimonial-author">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Marco" />
+        <div><h4>Marco Rossi</h4><span>Milan, Italy</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Preview -->
+<section class="gallery-preview">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-label">Photo Gallery</span>
+      <h2 class="section-title">Captured <em>Moments</em></h2>
+    </div>
+  </div>
+  <div class="gallery-grid" style="max-width:1200px;margin:3rem auto 0">
+    <div class="gallery-item" data-src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200&q=85">
+      <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80" alt="Villa" />
+      <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item" data-src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=900&q=85">
+      <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=600&q=80" alt="Safari" />
+      <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item" data-src="https://images.unsplash.com/photo-1562602833-0f4ab2fc46e3?w=900&q=85">
+      <img src="https://images.unsplash.com/photo-1562602833-0f4ab2fc46e3?w=600&q=80" alt="Elephant" />
+      <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item" data-src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&q=85">
+      <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Boat" />
+      <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item" data-src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=900&q=85">
+      <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=600&q=80" alt="Sigiriya" />
+      <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item" data-src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=900&q=85">
+      <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=600&q=80" alt="Galle" />
+      <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+  </div>
+  <div class="gallery-cta reveal">
+    <a href="gallery.html" class="btn-primary">View Full Gallery</a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <h2>Ready for Your<br><em>Sri Lanka Story?</em></h2>
+  <p>Let us craft a journey as unique as the island itself.</p>
+  <a href="booking.html" class="btn-primary">Start Planning Today</a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">Hotel Shiromi And <span>Rest</span></a>
+      <p>Sri Lanka's premier luxury travel brand. Crafting extraordinary journeys since 2014.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#villas">Luxury Villas</a></li>
+        <li><a href="services.html#safari">Safari Tours</a></li>
+        <li><a href="services.html#boat">Boat Tours</a></li>
+        <li><a href="services.html">Honeymoon Packages</a></li>
+        <li><a href="services.html">Group Travel</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+94771234567"><i class="fas fa-phone" style="margin-right:.5rem;color:var(--sand)"></i> +94 77 123 4567</a></li>
+        <li><a href="mailto:hello@ceylonluxe.lk"><i class="fas fa-envelope" style="margin-right:.5rem;color:var(--sand)"></i> hello@ceylonluxe.lk</a></li>
+        <li><a href="#"><i class="fas fa-map-marker-alt" style="margin-right:.5rem;color:var(--sand)"></i> Colombo 03, Sri Lanka</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Hotel Shiromi And Rest. All rights reserved.</p>
+    <p>Privacy Policy &nbsp;|&nbsp; Terms of Service</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <button id="lightboxClose" class="lightbox-close"><i class="fas fa-times"></i></button>
+  <button id="lightboxPrev" class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <div class="lightbox-inner"><img id="lightboxImg" src="" alt="Gallery" /></div>
+  <button id="lightboxNext" class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<!-- Floating Widgets -->
+<a href="https://wa.me/94771234567" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

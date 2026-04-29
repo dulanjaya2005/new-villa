@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Hotel Shiromi And Rest</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-logo">Hotel Shiromi And <span>Rest</span></div>
+  <div class="loader-bar"></div>
+</div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Hotel Shiromi And <span>Rest</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="service.html">Services</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section class="page-hero">
+  <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=1800&q=85" alt="Gallery" />
+  <div class="page-hero-content">
+    <h1>Our <em>Gallery</em></h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Gallery</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-label">Visual Stories</span>
+      <h2 class="section-title">Moments Captured <em>in Time</em></h2>
+      <p class="section-sub" style="margin:0 auto">A window into the experiences that await you — from morning safaris to golden sunsets on the water.</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="villa">Villas</button>
+      <button class="filter-btn" data-filter="safari">Safari</button>
+      <button class="filter-btn" data-filter="boat">Boat Tours</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-full-grid">
+
+      <!-- Villas -->
+      <div class="gallery-full-item reveal" data-cat="villa"
+        data-src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=700&q=80" alt="Villa Pool" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="villa"
+        data-src="https://images.unsplash.com/photo-1586611292717-f828b167408c?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1586611292717-f828b167408c?w=700&q=80" alt="Villa Interior" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="villa"
+        data-src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700&q=80" alt="Villa Bedroom" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="villa"
+        data-src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&q=80" alt="Luxury Pool" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="villa"
+        data-src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&q=80" alt="Resort View" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- Safari -->
+      <div class="gallery-full-item reveal" data-cat="safari"
+        data-src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=700&q=80" alt="Elephant Safari" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="safari"
+        data-src="https://images.unsplash.com/photo-1562602833-0f4ab2fc46e3?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1562602833-0f4ab2fc46e3?w=700&q=80" alt="Wild Elephant" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="safari"
+        data-src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=700&q=80" alt="Safari Landscape" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="safari"
+        data-src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=700&q=80" alt="Wildlife" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="safari"
+        data-src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=700&q=80" alt="Leopard" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- Boat Tours -->
+      <div class="gallery-full-item reveal" data-cat="boat"
+        data-src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=700&q=80" alt="Boat Tour" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="boat"
+        data-src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=700&q=80" alt="Coastal Waters" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="boat"
+        data-src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=700&q=80" alt="Sunset Cruise" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="boat"
+        data-src="https://images.unsplash.com/photo-1569025690938-a00729c9e1f9?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1569025690938-a00729c9e1f9?w=700&q=80" alt="Ocean Cruise" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-full-item reveal" data-cat="boat"
+        data-src="https://images.unsplash.com/photo-1506461883276-594a12b11cf3?w=1400&q=90">
+        <img src="https://images.unsplash.com/photo-1506461883276-594a12b11cf3?w=700&q=80" alt="River Tour" loading="lazy" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <h2>Your Photo Story<br><em>Awaits</em></h2>
+  <p>Every moment of your trip is a frame worth capturing.</p>
+  <a href="booking.html" class="btn-primary">Plan Your Journey</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">Hotel Shiromi And <span>Rest</span></a>
+      <p>Sri Lanka's premier luxury travel brand. Crafting extraordinary journeys since 2014.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#villas">Luxury Villas</a></li>
+        <li><a href="services.html#safari">Safari Tours</a></li>
+        <li><a href="services.html#boat">Boat Tours</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+94771234567"><i class="fas fa-phone" style="margin-right:.5rem;color:var(--sand)"></i> +94 77 123 4567</a></li>
+        <li><a href="mailto:hello@hotelshiromiandrest.com"><i class="fas fa-envelope" style="margin-right:.5rem;color:var(--sand)"></i> hello@hotelshiromiandrest.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Hotel Shiromi And Rest. All rights reserved.</p>
+    <p>Privacy Policy &nbsp;|&nbsp; Terms of Service</p>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox">
+  <button id="lightboxClose" class="lightbox-close"><i class="fas fa-times"></i></button>
+  <button id="lightboxPrev" class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <div class="lightbox-inner"><img id="lightboxImg" src="" alt="" /></div>
+  <button id="lightboxNext" class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<a href="https://wa.me/94771234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button id="scrollTop" class="scroll-top"><i class="fas fa-chevron-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>

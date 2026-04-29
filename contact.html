@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Hotel Shiromi And Rest</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-logo">Hotel Shiromi And <span>Rest</span></div>
+  <div class="loader-bar"></div>
+</div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Hotel Shiromi And <span>Rest</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="service.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section class="page-hero">
+  <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=1800&q=85" alt="Contact" />
+  <div class="page-hero-content">
+    <h1>Get in <em>Touch</em></h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+  <div class="contact-grid">
+    <!-- Info -->
+    <div class="reveal-left">
+      <span class="section-label">Contact Us</span>
+      <h2>We'd Love to<br><em style="font-family:var(--font-display);font-style:italic">Hear From You</em></h2>
+      <div class="divider"></div>
+      <p>Whether you're ready to book, just exploring ideas, or have a question about Sri Lanka, our friendly team is always happy to help. Reach out through any channel you prefer.</p>
+
+      <div class="contact-item">
+        <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+        <div>
+          <h4>Call Us</h4>
+          <p>+94 77 123 4567<br>Mon–Sun, 8am–8pm (SLST)</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <h4>Email Us</h4>
+          <p>hello@ceylonluxe.lk<br>bookings@ceylonluxe.lk</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div>
+          <h4>Visit Us</h4>
+          <p>42 Galle Road, Colombo 03<br>Sri Lanka</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon"><i class="fab fa-whatsapp"></i></div>
+        <div>
+          <h4>WhatsApp</h4>
+          <p>+94 77 123 4567<br>Instant response available</p>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="WhatsApp" title="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="TikTok" title="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube" title="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="reveal-right">
+      <div class="contact-form-wrap">
+        <h3>Send a Message</h3>
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cName">Your Name</label>
+              <input type="text" id="cName" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Email Address</label>
+              <input type="email" id="cEmail" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="cPhone">Phone Number</label>
+              <input type="tel" id="cPhone" placeholder="+1 234 567 8900" />
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <select id="cSubject">
+                <option value="">Select topic</option>
+                <option>Villa Enquiry</option>
+                <option>Safari Booking</option>
+                <option>Boat Tour</option>
+                <option>Custom Package</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="cMessage">Your Message</label>
+              <textarea id="cMessage" rows="6" placeholder="How can we help you plan your perfect Sri Lanka journey?" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">
+            <i class="fas fa-paper-plane" style="margin-right:.5rem"></i> Send Message
+          </button>
+          <div id="contactSuccess" class="success-msg">
+            <i class="fas fa-check-circle" style="margin-right:.5rem;color:var(--mid-green)"></i>
+            Thank you for reaching out! We'll be in touch within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<div class="map-section">
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126743.58449843268!2d79.77384405000001!3d6.921836999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1704067200000!5m2!1sen!2s"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Ceylon Luxe Location — Colombo, Sri Lanka"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+<!-- FAQ Strip -->
+<section class="section" style="background:var(--sand-pale)">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-label">Quick Answers</span>
+      <h2 class="section-title">Frequently <em>Asked</em></h2>
+    </div>
+    <div style="max-width:800px;margin:3rem auto 0">
+      <div style="display:flex;flex-direction:column;gap:1rem">
+        <details style="background:var(--white);border-radius:var(--radius-sm);padding:1.25rem 1.5rem;box-shadow:var(--shadow-sm)">
+          <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">
+            How far in advance should I book? <i class="fas fa-plus" style="color:var(--sand);font-size:.85rem"></i>
+          </summary>
+          <p style="margin-top:1rem;color:var(--text-mid);font-size:.88rem;line-height:1.8">
+            We recommend booking at least 4–8 weeks in advance, especially for peak season (December–March). However, we often accommodate last-minute requests — just reach out and we'll do our best.
+          </p>
+        </details>
+        <details style="background:var(--white);border-radius:var(--radius-sm);padding:1.25rem 1.5rem;box-shadow:var(--shadow-sm)">
+          <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">
+            Do you offer payment plans? <i class="fas fa-plus" style="color:var(--sand);font-size:.85rem"></i>
+          </summary>
+          <p style="margin-top:1rem;color:var(--text-mid);font-size:.88rem;line-height:1.8">
+            Yes. We typically request a 30% deposit to confirm your booking, with the remaining balance due 14 days before arrival. Custom payment arrangements can be made for group bookings.
+          </p>
+        </details>
+        <details style="background:var(--white);border-radius:var(--radius-sm);padding:1.25rem 1.5rem;box-shadow:var(--shadow-sm)">
+          <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">
+            What's the best time to visit Sri Lanka? <i class="fas fa-plus" style="color:var(--sand);font-size:.85rem"></i>
+          </summary>
+          <p style="margin-top:1rem;color:var(--text-mid);font-size:.88rem;line-height:1.8">
+            Sri Lanka is a year-round destination. The South and West coasts are best from November to April; the North and East coasts shine from May to September. Our team will advise the best region and timing based on your planned activities.
+          </p>
+        </details>
+        <details style="background:var(--white);border-radius:var(--radius-sm);padding:1.25rem 1.5rem;box-shadow:var(--shadow-sm)">
+          <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">
+            Are airport transfers included? <i class="fas fa-plus" style="color:var(--sand);font-size:.85rem"></i>
+          </summary>
+          <p style="margin-top:1rem;color:var(--text-mid);font-size:.88rem;line-height:1.8">
+            Airport transfers are included with all villa packages and available as an add-on for our tour-only bookings. We use luxury air-conditioned vehicles with professional drivers.
+          </p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+            <a href="index.html" class="nav-logo">Hotel Shiromi And  <span>Rest</span></a>
+
+      <p>Sri Lanka's premier luxury travel brand. Crafting extraordinary journeys since 2014.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#villas">Luxury Villas</a></li>
+        <li><a href="services.html#safari">Safari Tours</a></li>
+        <li><a href="services.html#boat">Boat Tours</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+94771234567"><i class="fas fa-phone" style="margin-right:.5rem;color:var(--sand)"></i> +94 77 123 4567</a></li>
+        <li><a href="mailto:hello@hotelshiromiandrest.com"><i class="fas fa-envelope" style="margin-right:.5rem;color:var(--sand)"></i> hello@hotelshiromiandrest.com</a></li>
+        <li><a href="#"><i class="fas fa-map-marker-alt" style="margin-right:.5rem;color:var(--sand)"></i> Colombo 03, Sri Lanka</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Hotel Shiromi And Rest. All rights reserved.</p>
+    <p>Privacy Policy &nbsp;|&nbsp; Terms of Service</p>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox">
+  <button id="lightboxClose" class="lightbox-close"><i class="fas fa-times"></i></button>
+  <button id="lightboxPrev" class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <div class="lightbox-inner"><img id="lightboxImg" src="" alt="" /></div>
+  <button id="lightboxNext" class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<a href="https://wa.me/94771234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button id="scrollTop" class="scroll-top"><i class="fas fa-chevron-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>
